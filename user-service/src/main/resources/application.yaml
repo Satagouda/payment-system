@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: user-service
+  datasource:
+    url: jdbc:h2:mem:userdb
+  h2:
+    console:
+      enabled: true
+server:
+  port:8091
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
